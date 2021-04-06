@@ -2,7 +2,7 @@
 ### Author: Viktor Säde
 
 ## Overview
-The aim of this project is to attempt to replicate the results of the paper "Transcriptomic and epigenomic characterization of the developing bat wing", with a focus on the bio-informatics methods used by the paper.
+The aim of this project is to attempt to replicate the results of the paper "Transcriptomic and epigenomic characterization of the developing bat wing", with a focus on the bio-informatics methods used by the paper. This project will use a subset of the data set of the paper and try to reproduce at least parts of the results. The main focus 
 
 
 ## Workflow
