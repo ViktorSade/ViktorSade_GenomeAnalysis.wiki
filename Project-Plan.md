@@ -2,14 +2,26 @@
 ### Author: Viktor Säde
 
 ## Overview
-The aim of this project is to attempt to replicate the results of the paper "Transcriptomic and epigenomic characterization of the developing bat wing", with a focus on the bio-informatics methods used by the paper. This project will use a subset of the data set of the paper and try to reproduce at least parts of the results. The main focus of the project will be 
+The aim of this project is to attempt to replicate the results of the paper "Transcriptomic and epigenomic characterization of the developing bat wing", with a focus on the bio-informatics methods used by the paper. This project will use a subset of the data set of the paper and try to reproduce at least parts of the results. With a main focus on discovering what genes are deferentially expressed between the hindlimb and forelimb of the bat genome subset.
 
 
-## Workflow
+## Analysis
+
 
 ![](https://user-images.githubusercontent.com/61353300/113700085-b2b05380-96d6-11eb-96fb-f242d1f47546.png)
 
 Figure 1. Shows the overall workflow of the genome analysis with each important part in bold letters with the corresponding software used below. Also shows the input and expected output for each work part.
 ### Bottlenecks
 
-### Data Organization
+## Time planning
+The project will have three overall deadlines:
+* 15/4 - 2021: Finish Genome Assembly
+* 29/4 - 2021: Finnish Genome Annotation
+* 4/5 - 2021: Finnish Expression Analysis
+
+## Data Organization
+The data will be organized into three folders:
+* Output, which contains all outputs from the steps in the work process.
+* Code, which contains all code used to run each step of the process.
+* Data, which contains all data/links to the relevant data used in the process.
+Furthermore all files will be organized in subfolders ....
