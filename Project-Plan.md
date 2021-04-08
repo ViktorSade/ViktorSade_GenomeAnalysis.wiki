@@ -6,11 +6,17 @@ The aim of this project is to attempt to replicate the results of the paper "Tra
 
 
 ## Analysis
+The workflow of the project can be followed in figure 1. The workflow can be divided into 4 main parts. 1 - pre-processing, which includes quality control of both WGS and RNA-seq data using FastQC and trimming using Trimmomatic. 2 - genome assembly, which includes aligning the trimmed WGS using SOAPdenovo as well as aligning the trimmed RNA. The assembled genome will also be controlled for quality using MUMerplot. 3 - Genome annotation, a functional and structural genome annotation will be done using BRAKER with the BAM files from the RNA alignment as well as the contigs from the genome assembly. 4 - Expression analysis, which will use the SAM files from the RNA alignment and the feature file from the genome annotation. 5 - further analysis, additional analysis will also be done, which include transcriptome assembly and test of heterozygosity for additional anaylsis of the bat genome.
 
 ![](https://user-images.githubusercontent.com/61353300/113733724-07fe5c00-96fb-11eb-9e5d-3406d8ed9af7.png)
 
 Figure 1. Shows the overall workflow of the genome analysis with each important part in bold letters with the corresponding software used below. Also shows the input and expected output for each work part.
 ### Bottlenecks
+There are not any major runtime bottlenecks in the analysis, however some key moments take a couple of hours to run which could become bottlenecks if they require multiple runs. These include:
+* Genome assembly, using SOAPdenovo, runtime ~ 1.5 hours.
+* Genome annotation, using BRAKER, runtime ~ can vary
+in addition to this some analysis such as heterozygosity might take 1.5 hours as well, however, since it is not a key moment of the process (figure 1) it is not necessarily considered as a bottleneck.
+
 
 ## Time planning
 The project will have three overall deadlines:
