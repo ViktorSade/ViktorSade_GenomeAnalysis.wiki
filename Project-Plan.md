@@ -25,7 +25,7 @@ The project will have three overall deadlines:
 * 4/5 - 2021: Finnish Expression Analysis
 
 ## Data
-There will be three main types of data 
+There will be two types of data used in the project rna-seq and wgs data. Both datasets are significant in size and will thus only be referenced and stored externally at uppmax. 
 
 ## Data Organization
 The data will be organized into three folders:
