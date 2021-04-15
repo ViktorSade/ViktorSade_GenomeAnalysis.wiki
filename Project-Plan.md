@@ -8,7 +8,7 @@ The aim of this project is to attempt to replicate the results of the paper "Tra
 ## Analysis
 The workflow of the project can be followed in figure 1. The workflow can be divided into 4 main parts. 1 - pre-processing, which includes quality control of both WGS and RNA-seq data using FastQC and trimming using Trimmomatic. 2 - genome assembly, which includes aligning the trimmed WGS using SOAPdenovo as well as aligning the trimmed RNA. The assembled genome will also be controlled for quality using MUMerplot. 3 - Genome annotation, a functional and structural genome annotation will be done using BRAKER with the BAM files from the RNA alignment as well as the contigs from the genome assembly. 4 - Expression analysis, which will use the SAM files from the RNA alignment and the feature file from the genome annotation. 5 - further analysis, additional analysis will also be done, which include transcriptome assembly and test of heterozygosity for additional anaylsis of the bat genome.
 
-![](https://user-images.githubusercontent.com/61353300/114101785-83f8cf80-98c6-11eb-94e4-c07f09c106e3.png)
+![](https://user-images.githubusercontent.com/61353300/114860183-f77d6e00-9deb-11eb-8288-edac3c49421b.png)
 
 Figure 1. Shows the overall workflow of the genome analysis with each important part in bold letters with the corresponding software used below. Also shows the input and expected output for each work part.
 ### Bottlenecks
