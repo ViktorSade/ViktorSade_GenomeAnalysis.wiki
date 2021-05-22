@@ -45,8 +45,6 @@ The Trimmomatic software was then run using the following script:
 
 Since the software was run using pair-ended reads, i.e. sel4_SRR1719266.1.fastq.gz and sel4_SRR1719266.2.fastq.gz, a total of four output files were also specified, the cd command was done to maneuver to the intended output location of the four files. The ILLUMINACLIP command specified the adapters to be removed by the software. LEADING and TRAILING specifies the quality threshold to cut of a base at the start and end of the reads. Sliding window specifies the number of bases the check the average quality over and also the quality threshold for the window, i.e. window size:quality threshold. MINLEN specifies the minimum length required for a read to be valid. 
 
-## Quality control
-
 
 
 
