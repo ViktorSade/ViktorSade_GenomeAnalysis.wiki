@@ -30,3 +30,11 @@ This was done by running the following commands inside the directory containing 
 Where the -d is used to prevent overwriting of reads of the same sample i.e. read 2 overwriting read 1. -s is used to specify the use of full names to avoid name cleaning which might also overwrite samples.
 
 ## Raw RNA-seq data
+For both read 1 and 2 we see some similar scores when it comes to Per base sequence quality as well as Per sequence quality score (figure 1, 2).
+![](https://user-images.githubusercontent.com/61353300/119230050-e3c7d480-bb1a-11eb-9f79-7ac48e1b9a7d.png)
+Figure 1. Shows the Per base sequence quality for read 1. With a similar result for read 2.
+
+![](https://user-images.githubusercontent.com/61353300/119230053-e62a2e80-bb1a-11eb-94e6-ca7dbf87005c.png)
+Figure 2. Shows the Per sequence quality scores for read 1. With a similar result for read 2.
+
+For both reads however, we some warnings as well. Both read 1 and 2 warns about the sequence duplication level (figure 3, 4), the values indicate the amount of sequence remaining if we were to remove the duplicated sequences. It could be an indication of some sort enrichment bias which could mean that the samples have been over sequenced.
