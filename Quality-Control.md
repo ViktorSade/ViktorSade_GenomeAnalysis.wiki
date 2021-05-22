@@ -45,4 +45,7 @@ Figure 3. Shows the Sequence duplication level for read one, where the x-axis in
 ![](https://user-images.githubusercontent.com/61353300/119230073-f510e100-bb1a-11eb-9f36-4aa9bf983707.png)
 Figure 4. Shows the Sequence duplication level for read one, where the x-axis indicates the number of duplicates. 
 
+For read 1 we can also see an error with the Per base sequence content (figure 5), this is not necessarily a problem, from the FastQC documentation some libraries produce such a bias i.e. the bias is by design.
 
+![](https://user-images.githubusercontent.com/61353300/119230063-eaeee280-bb1a-11eb-87cb-f15ec9f22Fcb7.png)
+Figure 5. Shows the Per base sequence content of read 1.
