@@ -38,3 +38,11 @@ Figure 1. Shows the Per base sequence quality for read 1. With a similar result 
 Figure 2. Shows the Per sequence quality scores for read 1. With a similar result for read 2.
 
 For both reads however, we some warnings as well. Both read 1 and 2 warns about the sequence duplication level (figure 3, 4), the values indicate the amount of sequence remaining if we were to remove the duplicated sequences. It could be an indication of some sort enrichment bias which could mean that the samples have been over sequenced.
+
+![](https://user-images.githubusercontent.com/61353300/119230067-ed513c80-bb1a-11eb-84e8-32fd9388175b.png)
+Figure 3. Shows the Sequence duplication level for read one, where the x-axis indicates the number of duplicates. 
+
+![](https://user-images.githubusercontent.com/61353300/119230073-f510e100-bb1a-11eb-9f36-4aa9bf983707.png)
+Figure 4. Shows the Sequence duplication level for read one, where the x-axis indicates the number of duplicates. 
+
+
