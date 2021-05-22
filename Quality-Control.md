@@ -1,0 +1,32 @@
+This section will examine the quality of the data from the collection and pre-processing. Both RNA-seq data and WGS data will be controlled.
+
+## FastQC
+The software used to perform the quality control of all data was FastQC which gives an overview of areas which might be a problem later in the process. Such metrics are "Per base sequence quality", "Per sequence quality score and "Adapter content".
+
+FastQC was run on uppmax using 1 core.
+The following modules were loaded:
+
+`module load bioinfo-tools, FastQC`
+
+The command was then run on both the raw and trimmed data with the -o flag to specify the output directory:
+
+`fastqc -o /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/analyses/1_preprocessing/fastqc_rna_raw/ /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/raw_data/rna_data/*`
+
+`fastqc -o /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/analyses/1_preprocessing/fastqc_rna_trimmed/ /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/trimmed_data/*`
+
+FastQC was also performed on the retrieved WGS-data:
+
+`fastqc -o /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/analyses/1_preprocessing/fastqc_wgs/ /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/raw_data/wgs_data/*`
+
+### MultiQC
+Since the WGS-data consists of 24 sequence files, it was useful to summarize them to get a better overview of the sequence quality. This could be done by using MultiQC, which can take multiple FastQC analyses and compiles them into a single html report.
+
+This was done by running the following commands inside the directory containing the FastQC files:
+
+`module load bioinfo-tools, MultiQC`
+
+`multiqc . -d -s`
+
+Where the -d is used to prevent overwriting of reads of the same sample i.e. read 2 overwriting read 1. -s is used to specify the use of full names to avoid name cleaning which might also overwrite samples.
+
+## Raw RNA-seq data
