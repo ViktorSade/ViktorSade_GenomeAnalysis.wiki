@@ -45,7 +45,12 @@ Figure 3. Shows the Sequence duplication level for read one, where the x-axis in
 ![](https://user-images.githubusercontent.com/61353300/119230073-f510e100-bb1a-11eb-9f36-4aa9bf983707.png)
 Figure 4. Shows the Sequence duplication level for read one, where the x-axis indicates the number of duplicates. 
 
-For read 1 we can also see an error with the Per base sequence content (figure 5), this is not necessarily a problem, from the FastQC documentation some libraries produce such a bias i.e. the bias is by design.
+For read 1 we can also see an error with the Per base sequence content (figure 5), this is not necessarily a problem, from the FastQC documentation some libraries produce such a bias in the beginning of the reads i.e. the bias is by design.
 
-![](https://user-images.githubusercontent.com/61353300/119230063-eaeee280-bb1a-11eb-87cb-f15ec9f22Fcb7.png)
-Figure 5. Shows the Per base sequence content of read 1.
+![](https://user-images.githubusercontent.com/61353300/119231047-2c818c80-bb1f-11eb-8303-e74a4deee051.png)
+Figure 5. Shows the Per base sequence content of read 1. Were we can see some discrepancies in the beginning of the reads.
+
+For read 2 we can also see and error with Overrepresented sequences (figure 6). As can be seen in the figure however, it is the poly-t sequence that is the primary cause of the issue, this is not necessarily an issue with the data, since it is typical for mRNA to have a poly-A tail, the poly-T tail is then the corresponding cDNA that resulted from the library creation.
+
+![](https://user-images.githubusercontent.com/61353300/119230071-f2ae8700-bb1a-11eb-8802-96a7ff42499e.png)
+Figure 6. Shows the Overrepresented sequences of read 2. Where a poly-T tail seems to be the main cause of the warning.
