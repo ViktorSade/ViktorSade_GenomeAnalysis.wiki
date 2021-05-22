@@ -62,3 +62,7 @@ Figure 7. Shows the adapter based on different libraries for read 1.
 
 ![](https://user-images.githubusercontent.com/61353300/119230077-f9d59500-bb1a-11eb-958b-4cb4e20f4acc.png)
 Figure 8. Shows the adapter based on different libraries for read 2. 
+
+
+## Trimmed RNA-seq data
+
