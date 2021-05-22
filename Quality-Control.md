@@ -54,3 +54,11 @@ For read 2 we can also see and error with Overrepresented sequences (figure 6). 
 
 ![](https://user-images.githubusercontent.com/61353300/119230071-f2ae8700-bb1a-11eb-8802-96a7ff42499e.png)
 Figure 6. Shows the Overrepresented sequences of read 2. Where a poly-T tail seems to be the main cause of the warning.
+
+There was also a stranger result from FastQC for both reads in regards to adapter content, we would expect to see some adapter content from the library creation (figure 7, 8). However, neither read indicated any adapters, this could mean that the software is looking for the wrong adapters and thus would only register the adapters as part of the sequence, although this is unlikely since an Illumina library was used. It could also mean that the adapters have already been removed, which would be unexpected since the RNA-seq data is in a raw format. Regardless it should not cause any major issues further on in the process.
+
+![](https://user-images.githubusercontent.com/61353300/119230075-f7733b00-bb1a-11eb-929e-a56f837129b4.png)
+Figure 7. Shows the adapter based on different libraries for read 1. 
+
+![](https://user-images.githubusercontent.com/61353300/119230077-f9d59500-bb1a-11eb-958b-4cb4e20f4acc.png)
+Figure 8. Shows the adapter based on different libraries for read 2. 
