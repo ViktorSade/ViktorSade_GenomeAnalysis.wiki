@@ -1,6 +1,7 @@
 This section will examine the quality of the data from the collection and pre-processing. Both RNA-seq data and WGS data will be controlled.
 
-## FastQC
+## Methods
+### FastQC
 The software used to perform the quality control of all data was FastQC which gives an overview of areas which might be a problem later in the process. Such metrics are "Per base sequence quality", "Per sequence quality score and "Adapter content".
 
 FastQC was run on uppmax using 1 core.
@@ -29,7 +30,7 @@ This was done by running the following commands inside the directory containing 
 
 Where the -d is used to prevent overwriting of reads of the same sample i.e. read 2 overwriting read 1. -s is used to specify the use of full names to avoid name cleaning which might also overwrite samples.
 
-## Raw RNA-seq data
+## Raw RNA-seq data analysis
 For both read 1 and 2 we see some similar scores when it comes to Per base sequence quality as well as Per sequence quality score (figure 1, 2).
 ![](https://user-images.githubusercontent.com/61353300/119230050-e3c7d480-bb1a-11eb-9f79-7ac48e1b9a7d.png)
 Figure 1. Shows the Per base sequence quality for read 1. With a similar result for read 2.
@@ -64,7 +65,7 @@ Figure 7. Shows the adapter based on different libraries for read 1.
 Figure 8. Shows the adapter based on different libraries for read 2. 
 
 
-## Trimmed RNA-seq data
+## Trimmed RNA-seq data analysis
 Since Trimmomatic is used to remove adapters, low quality bases and sequences with a low average quality, we would not expect to see any changes to the sequence duplication levels as well as the per base sequence content (figure 9, 10). In terms of the base and sequence quality we would only expect very small differences since the raw RNA-seq data was already of good quality (figure 1, 2) which is also something we see here (figure 11, 12). Since adapter content was reported as zero in the raw data we would also expect to see no difference in the trimmed data. The only area where we would expect to see some change is in read 2 with the overrepresented sequences, here we can clearly see that the poly-T tail has been trimmed down for read 2 (figure 13).
 
 ![](https://user-images.githubusercontent.com/61353300/119257098-1548aa80-bbc4-11eb-8d37-9f6d71b8714e.png)
@@ -83,10 +84,10 @@ Figure 12. Shows the per sequence quality score for the paired read 1 (1P) trim.
 Figure 13. Shows the Overrepresented sequences for the paired read 2 (2P) trim. Here we can see that the poly-T tail has much lower representation compared to that of figure 6.
 
 
-## Conclusion RNA-seq
+### Conclusion RNA-seq
 Since no adapter content was reported in neither the raw or trimmed RNA-seq data, together with the fact the the quality was at good levels to begin with it seems the trimming filed little function other than removing some overrepresented sequences.
 
-## WGS data
+## WGS data analysis
 From the MultiQC compiling we get a summary of the quality of the wgs data (figure 14), which shows that the over all sequence quality is good. We can however see that there is some warnings primarily when it comes to the per sequence GC content. We can see a spike in the distributions (figure 15) which could indicate a problem with the library used and could be related to some contaminant such as adapter dimers. We also see some warnings around the sequence length distribution but this is something we can disregard since we know that the sequences have varying lengths.
 
 ![](https://user-images.githubusercontent.com/61353300/119258480-0bc24100-bbca-11eb-93b3-7c7a65dcf0bc.png)
