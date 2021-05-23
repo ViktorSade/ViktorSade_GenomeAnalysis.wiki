@@ -65,4 +65,24 @@ Figure 8. Shows the adapter based on different libraries for read 2.
 
 
 ## Trimmed RNA-seq data
+Since Trimmomatic is used to remove adapters, low quality bases and sequences with a low average quality, we would not expect to see any changes to the sequence duplication levels as well as the per base sequence content (figure 9, 10). In terms of the base and sequence quality we would only expect very small differences since the raw RNA-seq data was already of good quality (figure 1, 2) which is also something we see here (figure 11, 12). Since adapter content was reported as zero in the raw data we would also expect to see no difference in the trimmed data. The only area where we would expect to see some change is in read 2 with the overrepresented sequences, here we can clearly see that the poly-T tail has been trimmed down for read 2 (figure 13).
+
+![](https://user-images.githubusercontent.com/61353300/119257098-1548aa80-bbc4-11eb-8d37-9f6d71b8714e.png)
+Figure 9. Shows the sequence duplication levels for the paired read 1 (1P) trim.
+
+![](https://user-images.githubusercontent.com/61353300/119257167-65277180-bbc4-11eb-85f4-d7a4191ad0a9.png)
+Figure 10. Shows the per base sequence content for the paired read 1 (1P) trim.
+
+![](https://user-images.githubusercontent.com/61353300/119257143-44f7b280-bbc4-11eb-8ba9-bd7c512a9db6.png)
+Figure 11. Shows the per base sequence quality for the paired read 1 (1P) trim. With a similar result for the paired read 2 (2P) trim. 
+
+![](https://user-images.githubusercontent.com/61353300/119257204-89834e00-bbc4-11eb-8ed6-f2550d1a35c7.png)
+Figure 12. Shows the per sequence quality score for the paired read 1 (1P) trim. With a similar result for the paired read 2 (2P) trim. 
+
+![](https://user-images.githubusercontent.com/61353300/119257241-a7e94980-bbc4-11eb-99e4-5679d07d15d8.png)
+Figure 13. Shows the Overrepresented sequences for the paired read 2 (2P) trim. Here we can see that the poly-T tail has much lower representation compared to that of figure 6.
+
+
+
+
 
