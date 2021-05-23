@@ -83,6 +83,17 @@ Figure 12. Shows the per sequence quality score for the paired read 1 (1P) trim.
 Figure 13. Shows the Overrepresented sequences for the paired read 2 (2P) trim. Here we can see that the poly-T tail has much lower representation compared to that of figure 6.
 
 
+## Conclusion RNA-seq
+Since no adapter content was reported in neither the raw or trimmed RNA-seq data, together with the fact the the quality was at good levels to begin with it seems the trimming filed little function other than removing some overrepresented sequences.
 
+## WGS data
+From the MultiQC compiling we get a summary of the quality of the wgs data (figure 14), which shows that the over all sequence quality is good. We can however see that there is some warnings primarily when it comes to the per sequence GC content. We can see a spike in the distributions (figure 15) which could indicate a problem with the library used and could be related to some contaminant such as adapter dimers. We also see some warnings around the sequence length distribution but this is something we can disregard since we know that the sequences have varying lengths.
 
+![](https://user-images.githubusercontent.com/61353300/119258480-0bc24100-bbca-11eb-93b3-7c7a65dcf0bc.png)
+Figure 14. Shows a summary of the FastQC report of all WGS samples. Here we can see an overall good results with some warnings around GC content, sequence length distribution and sequence duplication level.
 
+![](https://user-images.githubusercontent.com/61353300/119258477-0664f680-bbca-11eb-84f4-86ef6faca9ff.png)
+Figure 15. Shows the per sequence GC content of all wgs samples. Where we see a clear spike around the 25 % mark that could indicate some sort of contamination. 
+
+### Summary of WGS data
+Overall the sequences seem to be of a reasonable quality and should be usable for further analysis.
