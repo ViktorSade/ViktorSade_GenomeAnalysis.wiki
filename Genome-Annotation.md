@@ -80,4 +80,13 @@ Retrieving the reference Gff file and preparing it for the expression analysis w
 The grep command was used to retrieve all files relating to the scaffold (4) used for all other data.
 
 ## Functional annotation
+A functional annotation is done to connect sequences, in this case of genes, with biological information. By doing this, we can find out the functions of genes within the scaffold, and this can then be combined with an expression analysis to find out the function of genes that are of interest. 
+
+To perform the functional annotation, EggNOGmapper requires protein sequences in a fasta format. These transcript sequences can be produced by using gffread within the cufflinks package. The following code was used to write the transcript file:
+
+`module load bioinfo-tools, bowtie, cufflinks`
+
+`gffread -w transcripts.fa -g /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/ref_assembly/sel4_NW_015503979.fna extracted.gff`
+
+Here the -w flag specifies the transcript file we want to write, the -g flag specifies the assembled genome it is based on, and the extracted.gff file is the feature file the sequences are based on. Note that this command produces the nucleotide sequence, and not the protein sequence. 
 
