@@ -95,4 +95,4 @@ Converting the nucleotide fasta file to a protein fasta file was done online, us
 EggNOGmapper could then also be run online: http://eggnog-mapper.embl.de/ here the taxonomy was specified as eukaryotic. The results from the functional annotation will be discussed further in the expression analysis section. A snapshot of the results (figure 1) shows that it contains information such as e-value, score, name, GO terms and a short description. A total of 184 entries were found.
 
 ![](https://user-images.githubusercontent.com/61353300/119334305-4213c500-bc8b-11eb-8cc2-277bfcff86ec.PNG)
-Figure 1. Snapshot of the results from the functional annotation using EggNOGmapper.
+Figure 1. Snapshot of the results from the functional annotation using EggNOGmapper. The entire dataset can be found in the code section under analyses/3_Annotation/Functional_annotation.xlsx
