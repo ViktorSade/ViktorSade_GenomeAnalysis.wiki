@@ -48,7 +48,7 @@ While running the software initially, the following modules were also required t
 
 `module load biopython`
 
-The BRAKER software was then attempted to be used by running the following commands:
+The BRAKER software was then attempted to be used by running the following commands using 2 cores and 2 hours of runtime:
 
 `cd /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/bamfiles/`
 
@@ -66,10 +66,18 @@ The first thing to test was if there was an error with the GeneMark key, since t
 
 When this failed some different versions of GeneMark were tested, as well as different versions of AUGUSTUS and BRAKER itself. It was also tested by allowing the system to load the modules itself, by not specifying any version. This however did nothing to fix the issue as well.
 
-When there were no obvious fixes through the script, the data was examined more closely. Here it was first decided to use the reference genome assembly instead of the one produced in the project. There was some initial success with the pipeline getting to the AUGUSTUS gene prediction part using this genome. However it was then discovered that there were to few genes for the training model. It was discovered that only the trimmed RNA data had been used and the rest 
+When there were no obvious fixes through the script, the data was examined more closely. Here it was first decided to use the reference genome assembly instead of the one produced in the project. There was some initial success with the pipeline getting to the AUGUSTUS gene prediction part using this genome. However it was then discovered that there were to few genes for the training model. It was discovered that only the trimmed RNA data had been used and the rest had to be retrieved as described in the Pre-processing report. The new BAM files was then generated, and this time sorted by coordinate as well. After these changes the software did unfortunately revert to having issues with the GeneMark script. It was then decided, in the interest of time, to continue with a reference gff file instead.
 
-new key
-Reference Genome
-Rna alignment with reference
-change from bam unsorted to sorted
-Tried different genemark versions
+### Gff retrieval 
+Retrieving the reference Gff file and preparing it for the expression analysis was done using the following commands:
+
+`cp /proj/g2021012/2_Eckalbar_2016/additional_data/GCF_001595765.1_Mnat.v1_genomic.gff.gz ./`
+
+`gunzip -f GCF_001595765.1_Mnat.v1_genomic.gff.gz`
+
+`grep NW_015503979 GCF_001595765.1_Mnat.v1_genomic.gff > extracted.gff`
+
+The grep command was used to retrieve all files relating to the scaffold (4) used for all other data.
+
+## Functional annotation
+
