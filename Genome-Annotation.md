@@ -12,8 +12,62 @@ Furthermore GeneMark requires a key, also located in the `/home/username/` which
 
 `cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key`
 
-It was also decided to use a reference genome assembly
+It was also decided to use a reference genome assembly due to some initial problems with running the software, due to its questionable quality. This can be read about in the Genome Assembly section, note that before running the pipeline this genome was also used to generate the aligned BAM and SAM files, as described in the RNA Alignment section. Retrieving the reference genome was done using the following commands:
+
+`ln -s /proj/g2021012/2_Eckalbar_2016/additional_data/sel4_NW_015503979.fna.gz /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/wgs_assembly/`
+
+`gunzip -f /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/wgs_assembly/sel4_NW_015503979.fna.gz`
+
+Note that the last command is needed since BRAKER can't work with zipped files, which is not the case for most other software used in the project.
+
+Finally Braker can now be run by first loading the following modules:
+
+`module load bioinfo-tools`
+
+`module load braker/2.1.1_Perl5.24.1`
+
+`module load augustus/3.2.3_Perl5.24.1`
+
+`module load bamtools/2.5.1`
+
+`module load blast/2.9.0+`
+
+`module load GenomeThreader/1.7.0`
+
+`module load samtools/1.8`
+
+`module load GeneMark/4.33-es`
+
+While running the software initially, the following modules were also required to be loaded: 
+
+`module load cdbfasta`
+
+`module load diamond`
+
+`module load perl_modules`
+
+`module load biopython`
+
+The BRAKER software was then attempted to be used by running the following commands:
+
+`cd /home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/bamfiles/`
+
+`braker.pl --species=M_natalensis --genome=/home/viktosd/Genome_Analysis/ViktorSade_GenomeAnalysis/data/ref_assembly/sel4_NW_015503979.fna \`
+`--bam=sel4_SRR1719013Aligned.sortedByCoord.out.bam,sel4_SRR1719014Aligned.sortedByCoord.out.bam,sel4_SRR1719015Aligned.sortedByCoord.out.bam,.........all bam files (17) in a comma separated list \`
+`--AUGUSTUS_CONFIG_PATH=/home/viktosd/augustus_config --AUGUSTUS_BIN_PATH=/sw/bioinfo/augustus/3.4.0/snowy/bin --AUGUSTUS_SCRIPTS_PATH=/sw/bioinfo/augustus/3.4.0/snowy/scripts \`
+`--GENEMARK_PATH=/sw/bioinfo/GeneMark/4.33-es/snowy`
+
+Here the --bam flag specifies a the comma separated list of BAM files, which are the aligned by coordinate RNA-seq data. The --AUGUSTUS flags specify the paths to the config directory, the bin directory and the scripts directory in the uppmax system. The --GENEMARK flag specifies the path to the GeneMark directory inside the uppmax system.
+
 ### Analysis and error assessment 
+The BRAKER software had some crucial errors which made it unusable in the rest of the project. The error seemed to be around executing the gmes_petap.pl script. There are multiple theories as to why this was an issue and multiple solutions were tested.
+
+The first thing to test was if there was an error with the GeneMark key, since the script is within the GeneMark part of the process. To make sure that the key was up to date, an online version was downloaded instead. Following this link: http://exon.gatech.edu/GeneMark/license_download.cgi the "GeneMark-ES/ET/EP ver 4.65_lic" key was downloaded and replaced the previously generated .gm_key within the `/home/username/` directory. 
+
+When this failed some different versions of GeneMark were tested, as well as different versions of AUGUSTUS and BRAKER itself. It was also tested by allowing the system to load the modules itself, by not specifying any version. This however did nothing to fix the issue as well.
+
+When there were no obvious fixes through the script, the data was examined more closely. Here it was first decided to use the reference genome assembly instead of the one produced in the project. There was some initial success with the pipeline getting to the AUGUSTUS gene prediction part using this genome. However it was then discovered that there were to few genes for the training model. It was discovered that only the trimmed RNA data had been used and the rest 
+
 new key
 Reference Genome
 Rna alignment with reference
