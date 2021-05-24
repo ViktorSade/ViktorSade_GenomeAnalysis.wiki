@@ -85,4 +85,15 @@ Figure 3. Shows PCA plot where the red dots represent the two forelimb replicate
 
 From figure 1 we can see that a total of four genes are found to have a p-value of significance. It is hard to say whether or not this is a good result, the paper finds many genes that are of interest, however this project only examined a smaller subset of the data.
 
-When it comes to those four genes two of them have interesting names. The LOC name signifies that the gene is of a uncertain function, therefore it is hard based on the current analysis to state any function they might have, further studies would be required to analysis these sequences. Since they have uncertain function they do not show up in the functional annotation (see /analysi
+When it comes to those four genes two of them have interesting names. The LOC name signifies that the gene is of a uncertain function, therefore it is hard based on the current analysis to state any function they might have, further studies would be required to analysis these sequences. Since they have uncertain function they do not show up in the functional annotation (see analyses/3_Annotation/Functional_annotation.xlsx) either.  
+
+The other two genes are of more interest, we have TBX4 which is up-regulated in the hindlimb compared to the forelimb, and TBX2 which is down-regulated in the hindlimb compared to the forelimb, according to the heatmap (figure 1). We can see (figure 4) that both genes have a very low e-value, this means that the chance of randomly finding the corresponding sequence is very low, meaning it is a significant hit. Based on the description (figure 4) we can see that both genes are Tbox transcription factors. Based on the GO terms associated with TBX2, we can see that it is related to negative regulation of transcription by RNA polymerase II (GO:0000122). For TBX4 we can see that it is associated with DNA-binding transcription factor activity, RNA polymerase II-specific (GO:0000981).
+
+One of the main goals of the project was to replicate results from the paper, based on the results that the papers present we can't say much about TBX2 since they do not mention it, altough the TBX group is mentioned. However, when it comes to TBX4 they analysed it as being involved in DNA binding and transcriptional regulation which is consistent with the results of the project. 
+
+From the PCA plot (figure 3) we can see that hindlimb and forelimb are quite distinguishable, the analysis is however on a quit small subset of data and is thus more spread out compared to that of the paper. 
+
+Overall the project had some difficulties so it is hard to say 
+
+![](https://user-images.githubusercontent.com/61353300/119353844-acd0fa80-bca3-11eb-8115-3925a17693e0.PNG)
+Figure 4. Shows a snapshot of the functional annotation for the TBX2 and TBX4 gene. With the e-value in the 2nd column.
