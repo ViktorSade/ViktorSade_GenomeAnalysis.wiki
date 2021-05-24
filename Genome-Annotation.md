@@ -90,3 +90,9 @@ To perform the functional annotation, EggNOGmapper requires protein sequences in
 
 Here the -w flag specifies the transcript file we want to write, the -g flag specifies the assembled genome it is based on, and the extracted.gff file is the feature file the sequences are based on. Note that this command produces the nucleotide sequence, and not the protein sequence. 
 
+Converting the nucleotide fasta file to a protein fasta file was done online, using EMBOSS transeq: https://www.ebi.ac.uk/Tools/st/emboss_transeq/ using the standard codon table as well as all 6 reading frames.
+
+EggNOGmapper could then also be run online: http://eggnog-mapper.embl.de/ here the taxonomy was specified as eukaryotic. The results from the functional annotation will be discussed further in the expression analysis section. A snapshot of the results (figure 1) shows that it contains information such as e-value, score, name, GO terms and a short description. A total of 184 entries were found.
+
+![](https://user-images.githubusercontent.com/61353300/119334305-4213c500-bc8b-11eb-8cc2-277bfcff86ec.PNG)
+Figure 1. Snapshot of the results from the functional annotation using EggNOGmapper.
