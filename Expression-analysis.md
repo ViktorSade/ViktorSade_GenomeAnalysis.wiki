@@ -93,7 +93,7 @@ One of the main goals of the project was to replicate results from the paper, ba
 
 From the PCA plot (figure 3) we can see that hindlimb and forelimb are quite distinguishable, the analysis is however on a quit small subset of data and is thus more spread out compared to that of the paper. 
 
-Overall the project had some difficulties so it is hard to say 
+Overall the project had some difficulties and it would have been preferable to use the data produced during the project to also produce the end result. However, the end result was still somewhat successful so it should not be regarded as a complete failiure
 
 ![](https://user-images.githubusercontent.com/61353300/119353844-acd0fa80-bca3-11eb-8115-3925a17693e0.PNG)
 Figure 4. Shows a snapshot of the functional annotation for the TBX2 and TBX4 gene. With the e-value in the 2nd column.
